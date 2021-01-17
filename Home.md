@@ -1,3 +1,3 @@
 Personal log. 
 
-[[Deep learning 기초]]
+* [[Deep learning 기초]]
