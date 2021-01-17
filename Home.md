@@ -1,4 +1,4 @@
 Test
 
-[
+[Personal Log]
 ***
