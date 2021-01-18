@@ -11,6 +11,8 @@
 1. 진입 간선이 없는 노드만 선택하여 queue에 넣는다 (선행 노드가 없어야먄 queue에 삽입 가능)
 2. pop하면서 나가는 방향의 간선도 같이 제거함
 
+***
+
 ### 최소 신장 트리(minimal spanning tree)
 #### 정의
 * https://en.wikipedia.org/wiki/Minimum_spanning_tree
