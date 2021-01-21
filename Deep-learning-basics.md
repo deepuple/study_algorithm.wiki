@@ -1,0 +1,1 @@
+* https://sacko.tistory.com/10
